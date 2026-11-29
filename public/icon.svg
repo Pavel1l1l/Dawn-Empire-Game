@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#17253B" />
+      <stop offset="100%" stop-color="#09101A" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="48%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+  <rect x="20" y="20" width="472" height="472" rx="92" fill="none" stroke="url(#gold)" stroke-width="8" stroke-opacity="0.72" />
+  <circle cx="256" cy="256" r="168" fill="none" stroke="url(#sky)" stroke-width="4" stroke-opacity="0.4" stroke-dasharray="10 10" />
+  <circle cx="256" cy="256" r="136" fill="none" stroke="url(#gold)" stroke-width="3" stroke-opacity="0.5" />
+  <!-- Shield Crest -->
+  <path d="M256 98 L374 146 V266 C374 342 320 398 256 426 C192 398 138 342 138 266 V146 Z" fill="#0F1B2E" stroke="url(#gold)" stroke-width="10" stroke-linejoin="round" />
+  <!-- Crossed Tactical Compass Star -->
+  <polygon points="256,128 282,226 372,256 282,286 256,384 230,286 140,256 230,226" fill="url(#gold)" />
+  <polygon points="256,168 272,238 338,256 272,274 256,344 240,274 174,256 240,238" fill="#0F1B2E" />
+  <circle cx="256" cy="256" r="26" fill="url(#gold)" />
+  <circle cx="256" cy="256" r="11" fill="url(#sky)" />
+</svg>

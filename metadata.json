@@ -1,0 +1,6 @@
+{
+  "name": "Dawn Empires — Grand Strategy",
+  "description": "An accessible 1939 European grand strategy war game inspired by Hearts of Iron IV, featuring frontline division command, industry, research, national focuses, and diplomacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
